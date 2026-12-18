@@ -216,6 +216,17 @@
   .firm-cta .kicker{ color:#f0a184; }
   .firm-cta .btn{ flex:none; }
 
+  .host-card{ display:grid; grid-template-columns:minmax(220px,.72fr) 1.28fr; background:var(--deep); color:#fff; border:1px solid var(--deep); overflow:hidden; }
+  .host-card__portrait{ aspect-ratio:3/4; overflow:hidden; background:#211b16; }
+  .host-card__portrait img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .host-card__body{ display:flex; flex-direction:column; justify-content:center; padding:clamp(26px,5vw,54px); }
+  .host-card__body .kicker{ color:#f0a184; }
+  .host-card__role{ margin:24px 0 5px; color:rgba(255,255,255,.62); font-size:10px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; }
+  .host-card__body h2{ color:#fff; font-size:clamp(30px,4vw,46px); }
+  .host-card__rule{ width:46px; height:2px; margin:22px 0 16px; background:var(--accent); }
+  .host-card__body p{ max-width:38ch; margin:0; color:rgba(255,255,255,.76); font-size:14px; }
+  .host-card__meta{ margin-top:30px; padding-top:13px; border-top:1px solid rgba(255,255,255,.2); color:rgba(255,255,255,.56); font-size:10px; letter-spacing:.14em; text-transform:uppercase; }
+
   .hero--law{ background:var(--deep); color:#fff; padding:0 30px 44px; position:relative; overflow:hidden; }
   .hero--law .plate{ height:210px; margin:0 -30px 32px; overflow:hidden; }
   .hero--law .plate img{ width:100%; height:100%; object-fit:cover; opacity:.85; transition:transform 1.2s var(--ease); }
@@ -327,6 +338,12 @@
     .firm-cards{ grid-template-columns:1fr; }
     .firm-card:nth-child(odd){ border-right:0; }
     .firm-cta{ flex-direction:column; align-items:flex-start; padding:26px 22px; }
+    .host-card{ grid-template-columns:112px minmax(0,1fr); }
+    .host-card__body{ padding:20px 18px; }
+    .host-card__role{ margin-top:14px; }
+    .host-card__rule{ margin:14px 0 10px; }
+    .host-card__body p{ font-size:12px; }
+    .host-card__meta{ margin-top:16px; font-size:9px; }
     .filehead h1{ font-size:32px; }
     .masthead{ align-items:stretch; flex-direction:column; gap:12px; padding:16px 0 12px; }
     .wordmark{ align-self:flex-start; }

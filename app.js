@@ -177,7 +177,14 @@
       '<section class="band"><div class="cols">' +
         '<div class="cta reveal"><div class="kicker">For nominators</div><h2>Nominate a young artist</h2><p>Teachers, youth workers and working practitioners can nominate. We want a short description of the work, not a case for sympathy.</p><a class="btn btn--ghost" href="#/programs">Nomination criteria</a></div>' +
         '<div class="cta reveal" data-d="1"><div class="kicker">For supporters</div><h2>Join the pre-launch giving list</h2><p>Choose an amount and program now. Our team will contact you after launch to arrange any contribution.</p><a class="btn" href="#/give">Join the giving waitlist</a></div>' +
-      '</div></section></main>';
+      '</div></section>' +
+
+      '<section class="band band--tight"><article class="host-card reveal" aria-labelledby="main-host-name">' +
+        '<div class="host-card__portrait"><img src="media/photo_2026-12-18_22-48-18.jpg" alt="Portrait of Russell Hartley"></div>' +
+        '<div class="host-card__body"><div class="kicker">Meet the host</div><div class="host-card__role">Main host</div>' +
+          '<h2 id="main-host-name">Russell Hartley</h2><div class="host-card__rule"></div>' +
+          '<p>Hosting Meridian Trust’s Los Angeles launch.</p><div class="host-card__meta">Meridian Trust &middot; Los Angeles &middot; 2026</div>' +
+        '</div></article></section></main>';
   }
 
   function pageArtist(id){
