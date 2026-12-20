@@ -181,10 +181,16 @@
 
       '<section class="band band--tight"><article class="host-card reveal" aria-labelledby="main-host-name">' +
         '<div class="host-card__portrait"><img src="media/photo_2026-12-18_22-48-18.jpg" alt="Portrait of Russell Hartley"></div>' +
-        '<div class="host-card__body"><div class="kicker">Meet the host</div><div class="host-card__role">Main host</div>' +
+        '<div class="host-card__body"><div class="kicker">Meet the hosts</div><div class="host-card__role">Main host</div>' +
           '<h2 id="main-host-name">Russell Hartley</h2><div class="host-card__rule"></div>' +
           '<p>Hosting Meridian Trust’s Los Angeles launch.</p><div class="host-card__meta">Meridian Trust &middot; Los Angeles &middot; 2026</div>' +
-        '</div></article></section></main>';
+        '</div></article>' +
+        '<article class="host-card reveal" aria-labelledby="michael-host-name">' +
+          '<div class="host-card__portrait"><img src="media/photo_2026-12-20_21-12-28.jpg" alt="Portrait of Michael Desronvil"></div>' +
+          '<div class="host-card__body"><div class="kicker">Meet the hosts</div><div class="host-card__role">Host</div>' +
+            '<h2 id="michael-host-name">Michael Desronvil</h2><div class="host-card__rule"></div>' +
+            '<p>Hosting Meridian Trust’s Los Angeles launch.</p><div class="host-card__meta">Meridian Trust &middot; Los Angeles &middot; 2026</div>' +
+          '</div></article></section></main>';
   }
 
   function pageArtist(id){
