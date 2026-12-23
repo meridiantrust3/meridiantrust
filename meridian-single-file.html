@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meridian Trust — Los Angeles Launch 2026</title>
-<meta name="description" content="Meridian Trust is a new U.S. foundation launching in Los Angeles on December 20, 2026. Join the pre-launch giving waitlist.">
+<title>Meridian Trust ? Support Young Artists</title>
+<meta name="description" content="Meridian Trust supports young artists through instruments, studio access, mentoring and arts programs. View artist funding goals and donate.">
 <style>
   :root{
     --ink:#17140f; --ink-2:#6a6358; --rule:#ddd3c4; --paper:#fbf6ee; --card:#ffffff;
@@ -375,7 +375,7 @@
       <div class="pl-mark"><i></i>Meridian</div>
       <div class="pl-rule"><div class="pl-fill" id="pl-fill"></div></div>
       <div class="pl-num" id="pl-num">000</div>
-      <div class="pl-label">Los Angeles launch &middot; December 20, 2026</div>
+      <div class="pl-label">Supporting young artists in Los Angeles</div>
     </div>
   </div>
 
@@ -392,11 +392,12 @@
   <div id="view"></div>
 
   <footer class="footer">
-    <div>Meridian Trust &middot; launching in Los Angeles on December 20, 2026 &middot; Meridian Legal LLP is a separate entity</div>
+    <div>Meridian Trust &middot; Los Angeles, California &middot; Meridian Legal LLP is a separate entity</div>
     <div style="display:flex;gap:16px;white-space:nowrap;"><a href="#">Safeguarding</a><a href="#">Privacy</a><a href="#">Complaints</a></div>
   </footer>
 </div>
 <script>
+
 (function(){
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var view = document.getElementById('view');
@@ -424,7 +425,7 @@
   };
 
   var ARTISTS = {
-    idris:{ name:"Idris Mensah", age:16, craft:"Production and beat-making", city:"Brooklyn, New York", months:14, raised:0, goal:2400,
+    idris:{ name:"Idris Mensah", age:16, craft:"Production and beat-making", city:"Brooklyn, New York", months:14, raised:1200, goal:2400,
       img:IMG.prod, alt:"A music producer working at a laptop in a recording studio",
       blurb:"Builds beats on a borrowed laptop that overheats after forty minutes. Three EPs for local rappers and a short film score already behind him.",
       intro:"Idris builds beats on a borrowed laptop that overheats after forty minutes. He has produced three EPs for local rappers and scored a short film for a youth theatre. The request would provide a rebuilt desktop, an interface and a monitored room share at a local studio so he can mix at volume instead of on headphones.",
@@ -435,7 +436,7 @@
       quote:"They asked what the work needed. Nobody asked me to prove I deserved it.",
       frames:[IMG.desk,IMG.prod,IMG.studio]
     },
-    noor:{ name:"Noor Haddad", age:15, craft:"Ballet", city:"Detroit, Michigan", months:8, raised:0, goal:1900,
+    noor:{ name:"Noor Haddad", age:15, craft:"Ballet", city:"Detroit, Michigan", months:8, raised:600, goal:1900,
       img:IMG.ballet, alt:"A young ballet dancer practicing in a studio",
       blurb:"Accepted onto a vocational scheme two hours from home. Travel support could help her stay in the room.",
       intro:"Noor was accepted into an arts program two hours from home and was close to turning it down over travel costs. The request includes pointe shoes every eleven weeks and transportation to classes.",
@@ -446,7 +447,7 @@
       quote:"I stopped counting the fare and started counting the classes.",
       frames:[IMG.ballet,IMG.stage]
     },
-    callum:{ name:"Callum Reid", age:17, craft:"Jazz trumpet", city:"Chicago, Illinois", months:24, raised:0, goal:2200,
+    callum:{ name:"Callum Reid", age:17, craft:"Jazz trumpet", city:"Chicago, Illinois", months:24, raised:800, goal:2200,
       img:IMG.trumpet, alt:"A young trumpet player in a rehearsal room",
       blurb:"Holds the lead chair in a youth jazz orchestra and sits in with two professional quartets.",
       intro:"Callum holds the lead chair in a youth jazz orchestra and is regularly asked to sit in with two professional quartets. He has been playing on a school instrument with a sticking second valve. Requested support would provide a used Bach Strad and fortnightly lessons with a working player.",
@@ -457,7 +458,7 @@
       quote:"The horn was the difference between being heard and being forgiven.",
       frames:[IMG.trumpet,IMG.group]
     },
-    ada:{ name:"Ada Whitcombe", age:18, craft:"Printmaking", city:"Philadelphia, Pennsylvania", months:6, raised:0, goal:1500,
+    ada:{ name:"Ada Whitcombe", age:18, craft:"Printmaking", city:"Philadelphia, Pennsylvania", months:6, raised:1400, goal:1500,
       img:IMG.press, alt:"Hands setting metal type in a letterpress workshop",
       blurb:"Runs a small letterpress press out of a shared studio. Works in editions, not one-offs.",
       intro:"Ada runs a small letterpress press from a shared studio and works in editions rather than one-offs. The request would cover paper stock, plate costs and a technician's time for two open-edition runs, plus her share of the studio rent while she is producing.",
@@ -468,7 +469,7 @@
       quote:"An edition only means something if you can afford the paper.",
       frames:[IMG.press,IMG.studio]
     },
-    tomas:{ name:"Tomas Ferreira", age:15, craft:"Illustration", city:"Austin, Texas", months:11, raised:0, goal:1350,
+    tomas:{ name:"Tomas Ferreira", age:15, craft:"Illustration", city:"Austin, Texas", months:11, raised:500, goal:1350,
       img:IMG.tablet, alt:"Portrait of a young illustrator",
       blurb:"Draws long-form comics about his family's move to the United States. Working in panels, not single images.",
       intro:"Tomas draws long-form comics about his family's move to the United States, in panels, with a patience well beyond his age. He has been working on a five-year-old tablet with a dead pressure strip. Requested support would provide a pressure-sensitive tablet and mentorship with a published cartoonist.",
@@ -479,7 +480,7 @@
       quote:"The pen has to know how hard I press. Mine stopped knowing.",
       frames:[IMG.tablet,IMG.studio]
     },
-    elena:{ name:"Elena Vasquez", age:14, craft:"Piano", city:"Baltimore, Maryland", months:4, raised:0, goal:1100,
+    elena:{ name:"Elena Vasquez", age:14, craft:"Piano", city:"Baltimore, Maryland", months:4, raised:840, goal:1100,
       img:IMG.piano, alt:"A young pianist practicing on a grand piano",
       blurb:"Plays in a regional youth orchestra on a school upright with three dead keys.",
       intro:"Elena plays in a regional youth orchestra and practices on a school upright with three dead keys in the top octave. Requested support would contribute to a fractional-size loan piano, a technician's tuning each term and an adjustable bench.",
@@ -504,8 +505,9 @@
 
   function barHTML(raised, goal){
     var pct = Math.min(100, Math.round(raised / goal * 100));
-    return '<div class="bar"><div class="label"><b>Funding target</b><span>' + money(goal) + '</span></div>' +
-      '<div class="track"><div class="fill" data-w="' + pct + '"></div></div><p class="small muted" style="margin:8px 0 0">Pre-launch request; no funds have been collected through this site.</p></div>';
+    var remaining = Math.max(0, 100 - pct);
+    return '<div class="bar"><div class="label"><b>' + money(raised) + ' donated</b><span>' + remaining + '% remaining</span></div>' +
+      '<div class="track"><div class="fill" data-w="' + pct + '"></div></div><p class="small muted" style="margin:8px 0 0">Funding goal: ' + money(goal) + '</p></div>';
   }
   function sectionHead(kick, title, note){
     return '<div class="section-head"><div><div class="kicker" style="margin-bottom:10px">' + kick + '</div><h2>' + title + '</h2></div>' +
@@ -514,6 +516,9 @@
 
   function pageTalent(){
     var lead = ARTISTS.idris;
+    var totalRaised = ORDER.reduce(function(sum, key){ return sum + ARTISTS[key].raised; }, 0);
+    var totalGoal = ORDER.reduce(function(sum, key){ return sum + ARTISTS[key].goal; }, 0);
+    var remainingPct = Math.max(0, 100 - Math.round(totalRaised / totalGoal * 100));
     var cards = ORDER.filter(function(k){ return k !== "idris"; }).map(function(k, i){
       var a = ARTISTS[k];
       return '<article class="person reveal" data-d="' + ((i % 4) + 1) + '">' +
@@ -527,9 +532,9 @@
 
     return '<main class="page-anim">' +
       '<section class="band"><div class="hero"><div>' +
-        '<div class="kicker">Los Angeles launch &middot; December 20, 2026</div>' +
+        '<div class="kicker">Launched in Los Angeles &middot; December 20, 2026</div>' +
         '<h1 id="h1">We back young talent before the world notices it.</h1>' +
-        '<p class="lead">Launching in 2026, Meridian will help young artists access the instruments, studios, teachers and materials they need to develop their work. No competitions. No spectacle. We focus on the support each artist needs to take the next step.</p>' +
+        '<p class="lead">Meridian helps young artists access the instruments, studios, teachers and materials they need to develop their work. No competitions. No spectacle. We focus on the support each artist needs to take the next step.</p>' +
         '<div class="row-actions"><a class="btn" href="#roster">Meet the inaugural artists</a><a class="btn btn--ghost" href="#/programs">How funding works</a></div>' +
       '</div><figure class="figure reveal" data-d="2"><img src="' + IMG.cello + '" alt="A young cellist practicing in a bright room"><figcaption>Los Angeles, California</figcaption></figure></div></section>' +
 
@@ -539,12 +544,12 @@
       '</div></div>' +
 
       '<section class="band--flush"><div class="stats">' +
-        '<div class="stat"><b>2026</b><span>launch year</span></div>' +
-        '<div class="stat"><b>Los Angeles</b><span>launch city</span></div>' +
-        '<div class="stat"><b>4</b><span>arts programs in our inaugural year</span></div>' +
+        '<div class="stat"><b>' + money(totalRaised) + '</b><span>donations received for the artists</span></div>' +
+        '<div class="stat"><b>' + remainingPct + '%</b><span>of artist funding goals remain</span></div>' +
+        '<div class="stat"><b>4</b><span>arts programs</span></div>' +
       '</div></section>' +
 
-      '<section class="band" id="roster">' + sectionHead("Inaugural cohort", "Six artist profiles", "Meet the young artists and funding requests featured for Meridian's 2026 launch.") +
+      '<section class="band" id="roster">' + sectionHead("Inaugural cohort", "Six artist profiles", "Meet the artists, their funding goals and donations recorded so far.") +
         '<div class="people">' +
         '<article class="person person--lead dark reveal"><div class="thumb"><img src="' + lead.img + '" alt="' + lead.alt + '"></div>' +
           '<div class="body"><div class="craft">' + lead.craft + '</div>' +
@@ -565,29 +570,29 @@
             '<div class="film-ui"><button class="playbtn" id="fplay" aria-label="Play the studio film"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></button>' +
             '<div class="film-prog"><i id="fprog"></i></div><span class="film-tc" id="ftc">00:00</span></div>' +
           '</div></div>' +
-          '<div class="row-actions" style="margin-top:18px"><a class="btn" href="#/give?to=idris">Add to giving waitlist</a><a class="btn btn--ghost" href="#/artist/idris">Open the file</a></div>' +
+          '<div class="row-actions" style="margin-top:18px"><a class="btn" href="#/give?to=idris">Donate to Idris</a><a class="btn btn--ghost" href="#/artist/idris">Open the file</a></div>' +
           '</div></article>' + cards + '</div></section>' +
 
-      '<section class="band band--flush"><div class="quote-band"><p>A new foundation. A first year of opportunity for young artists.</p><cite>Los Angeles launch &middot; December 20, 2026</cite></div></section>' +
+      '<section class="band band--flush"><div class="quote-band"><p>A foundation creating opportunity for young artists.</p><cite>Meridian Trust &middot; Los Angeles</cite></div></section>' +
 
       '<section class="band band--flush"><div class="wide-plate"><img src="' + IMG.group + '" alt="Children singing together in a choir"></div></section>' +
 
       '<section class="band"><div class="cols">' +
         '<div class="cta reveal"><div class="kicker">For nominators</div><h2>Nominate a young artist</h2><p>Teachers, youth workers and working practitioners can nominate. We want a short description of the work, not a case for sympathy.</p><a class="btn btn--ghost" href="#/programs">Nomination criteria</a></div>' +
-        '<div class="cta reveal" data-d="1"><div class="kicker">For supporters</div><h2>Join the pre-launch giving list</h2><p>Choose an amount and program now. Our team will contact you after launch to arrange any contribution.</p><a class="btn" href="#/give">Join the giving waitlist</a></div>' +
+        '<div class="cta reveal" data-d="1"><div class="kicker">For supporters</div><h2>Support a young artist</h2><p>Choose an artist or program and make a one-time or monthly donation.</p><a class="btn" href="#/give">Donate now</a></div>' +
       '</div></section>' +
 
       '<section class="band band--tight"><article class="host-card reveal" aria-labelledby="main-host-name">' +
         '<div class="host-card__portrait"><img src="media/photo_2026-12-18_22-48-18.jpg" alt="Portrait of Russell Hartley"></div>' +
         '<div class="host-card__body"><div class="kicker">Meet the hosts</div><div class="host-card__role">Main host</div>' +
           '<h2 id="main-host-name">Russell Hartley</h2><div class="host-card__rule"></div>' +
-          '<p>Hosting Meridian Trust’s Los Angeles launch.</p><div class="host-card__meta">Meridian Trust &middot; Los Angeles &middot; 2026</div>' +
+          '<p>Hosted Meridian Trust’s Los Angeles launch.</p><div class="host-card__meta">Meridian Trust &middot; Los Angeles &middot; 2026</div>' +
         '</div></article>' +
         '<article class="host-card reveal" aria-labelledby="michael-host-name">' +
           '<div class="host-card__portrait"><img src="media/photo_2026-12-20_21-12-28.jpg" alt="Portrait of Michael Desronvil"></div>' +
           '<div class="host-card__body"><div class="kicker">Meet the hosts</div><div class="host-card__role">Host</div>' +
             '<h2 id="michael-host-name">Michael Desronvil</h2><div class="host-card__rule"></div>' +
-            '<p>Hosting Meridian Trust’s Los Angeles launch.</p><div class="host-card__meta">Meridian Trust &middot; Los Angeles &middot; 2026</div>' +
+            '<p>Hosted Meridian Trust’s Los Angeles launch.</p><div class="host-card__meta">Meridian Trust &middot; Los Angeles &middot; 2026</div>' +
           '</div></article></section></main>';
   }
 
@@ -595,6 +600,7 @@
     var a = ARTISTS[id];
     if(!a) return pageTalent();
     var pct = Math.min(100, Math.round(a.raised / a.goal * 100));
+    var remainingPct = Math.max(0, 100 - pct);
     var budgetRows = a.budget.map(function(b){ return '<div><span>' + b[0] + '</span><span>' + money(b[1]) + '</span></div>'; }).join("");
     var total = a.budget.reduce(function(s,b){ return s + b[1]; }, 0);
     var tl = a.timeline.map(function(t){ return '<div><b>' + t[0] + '</b><p>' + t[1] + '</p></div>'; }).join("");
@@ -615,10 +621,10 @@
           '<div class="lrow"><span>Safeguarding</span><span>Checks and references completed before any award.</span></div></div>' +
       '</div><div>' +
         '<div class="kicker" style="margin-bottom:10px">The need</div>' +
-        '<div class="bar dark" style="margin-bottom:16px"><div class="label"><b>Funding target</b><span>' + money(a.goal) + '</span></div>' +
-          '<div class="track"><div class="fill" data-w="' + pct + '"></div></div><p class="small muted" style="margin:8px 0 0">Pre-launch request; no funds have been collected through this site.</p></div>' +
+        '<div class="bar dark" style="margin-bottom:16px"><div class="label"><b>' + money(a.raised) + ' donated</b><span>' + remainingPct + '% remaining</span></div>' +
+          '<div class="track"><div class="fill" data-w="' + pct + '"></div></div><p class="small muted" style="margin:8px 0 0">Funding goal: ' + money(a.goal) + '</p></div>' +
         '<div class="budget">' + budgetRows + '<div class="total"><span>Total</span><span>' + money(total) + '</span></div></div>' +
-        '<a class="btn" href="#/give?to=' + id + '" style="width:100%;text-align:center;margin-top:16px">Add to giving waitlist</a>' +
+        '<a class="btn" href="#/give?to=' + id + '" style="width:100%;text-align:center;margin-top:16px">Donate to ' + a.name.split(" ")[0] + '</a>' +
         '<p class="small muted" style="margin-top:10px">Money is restricted to this file. Anything left over rolls into the library.</p>' +
       '</div></div></section>' +
 
@@ -654,11 +660,11 @@
         '<p style="font-size:14px">Applicants hear back within three weeks. A refusal always names what was missing and invites a resubmission.</p>' +
         '<p style="font-size:14px;margin-bottom:0">Nothing is decided on grades, or on how polished the work already is.</p></div></div></section>' +
       '<section class="band"><div class="lawbar"><div><div class="kicker">Governance</div><h2 style="margin-top:10px">Our first-year plan</h2></div>' +
-        '<p class="small muted" style="margin:0;max-width:36ch">Meridian Trust is a new foundation launching in Los Angeles on December 20, 2026.</p></div>' +
-        '<p style="font-size:14px;max-width:64ch;margin-top:24px">We will share a financial summary after our first reporting period. Contact our team for information about the organization and available contribution documentation.</p></section>' +
-      '<section class="band"><div class="split split--give"><div><div class="kicker">Give</div><h3 style="margin:10px 0">Support a program</h3>' +
-        '<p style="margin-bottom:14px">Join the pre-launch list with a one-time or monthly gift in mind. Our team will confirm the next steps after launch.</p>' +
-        '<div class="row-actions" style="margin-top:0"><a class="btn" href="#/give">Join the giving waitlist</a><a class="btn btn--ghost" href="#/give?tax=1">Ask about tax documentation</a></div></div>' +
+      '<p class="small muted" style="margin:0;max-width:36ch">Meridian Trust launched in Los Angeles on December 20, 2026.</p></div>' +
+        '<p style="font-size:14px;max-width:64ch;margin-top:24px">We will share a financial summary after each reporting period. Contact our team for information about the organization and available contribution documentation.</p></section>' +
+        '<section class="band"><div class="split split--give"><div><div class="kicker">Give</div><h3 style="margin:10px 0">Support a program</h3>' +
+        '<p style="margin-bottom:14px">Choose an artist or program and make a one-time or monthly donation.</p>' +
+        '<div class="row-actions" style="margin-top:0"><a class="btn" href="#/give">Donate now</a><a class="btn btn--ghost" href="#/give?tax=1">Ask about tax documentation</a></div></div>' +
         '<div><div class="kicker">Apply</div><h3 style="margin:10px 0">Start a nomination</h3>' +
         '<p style="margin-bottom:14px">Nominations open on the first of each month and close when the panel is full.</p>' +
         '<div class="row-actions" style="margin-top:0"><a class="btn btn--ghost" href="mailto:meridiantrust3@gmail.com?subject=Young%20artist%20nomination">Email to ask about nominations</a></div></div></div></section>' +
@@ -786,20 +792,20 @@
       var a = ARTISTS[D.to];
       var left = Math.max(0, a.goal - a.raised);
       if(left === 0) return a.name + '\'s file is fully funded. Please choose another destination.';
-      if(D.amount >= left) return 'After launch, a confirmed contribution of <b>' + money(D.amount) + '</b> could cover the remaining funding target for ' + a.name + '.';
-      return 'After launch, if confirmed, a contribution of <b>' + money(D.amount) + '</b> could bring this request to ' + Math.min(100, Math.round((a.raised + D.amount) / a.goal * 100)) + '%. ' + money(Math.max(0, left - D.amount)) + ' would remain.';
+      if(D.amount >= left) return 'A donation of <b>' + money(D.amount) + '</b> would cover the remaining funding target for ' + a.name + '.';
+      return 'A donation of <b>' + money(D.amount) + '</b> would bring this request to ' + Math.min(100, Math.round((a.raised + D.amount) / a.goal * 100)) + '%. ' + money(Math.max(0, left - D.amount)) + ' would remain.';
     }
-    return 'After launch, if confirmed, a gift of <b>' + money(D.amount) + '</b> could fund about ' + n + ' ' + label + '.';
+    return 'A donation of <b>' + money(D.amount) + '</b> could fund about ' + n + ' ' + label + '.';
   }
 
   function pageGive(params){
     if(params.get("to")) D.to = params.get("to");
     D.taxInfoInquiry = params.get("tax") === "1";
-    return '<main class="page-anim"><section class="band"><div class="kicker">Pre-launch giving &middot; Los Angeles &middot; December 20, 2026</div>' +
-      '<h1 id="h1" style="margin:16px 0 16px;max-width:20ch">Join the giving waitlist.</h1>' +
-      '<p class="lead" style="max-width:54ch">Choose an intended amount and what you would like it to support. This registers interest only; no payment is taken here. Email the reference to our team, and they will reply after launch with next steps.</p></section>' +
+    return '<main class="page-anim"><section class="band"><div class="kicker">Give &middot; Meridian Trust</div>' +
+      '<h1 id="h1" style="margin:16px 0 16px;max-width:20ch">Support a young artist.</h1>' +
+      '<p class="lead" style="max-width:54ch">Choose a donation amount and where it should go. Email our team to arrange a one-time or monthly contribution.</p></section>' +
       '<section class="band"><div class="cols"><div>' +
-        '<div class="widget"><div class="widget-head"><h3>Pre-launch giving request</h3><p>This is a waitlist request, not a payment.</p></div>' +
+        '<div class="widget"><div class="widget-head"><h3>Choose your donation</h3><p>Support an artist or one of Meridian’s programs.</p></div>' +
         '<div class="widget-body" id="wbody">' +
           '<div class="seg" role="group" aria-label="Frequency">' +
             '<button type="button" data-freq="one" aria-pressed="' + (!D.monthly) + '">One-time</button>' +
@@ -810,18 +816,18 @@
           '<div class="custom"><span>$</span><input id="custom" type="number" min="1" step="1" placeholder="Other amount" value="' + (D.amount) + '"></div>' +
           '<div class="field"><label for="alloc">I would like my contribution to support</label><select id="alloc">' + allocationOptions() + '</select></div>' +
           '<div class="impact" id="impact">' + impactText() + '</div>' +
-          '<button class="btn" id="request" type="button" style="width:100%;text-align:center;margin-top:16px">Get a waitlist reference</button>' +
-          '<p class="note muted" style="margin:10px 0 0">Email the reference and your chosen cause to our team. They will contact you after launch to arrange any contribution.</p>' +
+          '<button class="btn" id="request" type="button" style="width:100%;text-align:center;margin-top:16px">Arrange this donation</button>' +
+          '<p class="note muted" style="margin:10px 0 0">Your email will include the amount and recipient. Our team will reply with payment instructions.</p>' +
         '</div></div>' +
       '</div><div>' +
         '<div class="kicker" style="margin-bottom:12px">Estimated program costs</div>' +
         '<div class="list-rows">' + PROGRAMS.map(function(p){ return '<div class="lrow"><span>' + p.t + '</span><span>' + p.c + '</span></div>'; }).join("") + '</div>' +
         '<div class="kicker" style="margin:24px 0 12px">Other ways</div>' +
-        '<div class="list-rows"><div class="lrow"><span>ACH bank transfer</span><span>Discuss after launch</span></div>' +
-        '<div class="lrow"><span>Legacy contribution</span><span>Discuss after launch</span></div>' +
-        '<div class="lrow"><span>Give in memory</span><span>Discuss after launch</span></div>' +
-        '<div class="lrow"><span>Employer matching</span><span>Discuss after launch</span></div></div>' +
-        '<p class="small muted" style="margin-top:20px">Our team will reply after December 20, 2026, to arrange any contribution and provide applicable documentation.</p>' +
+        '<div class="list-rows"><div class="lrow"><span>ACH bank transfer</span><span>Arrange by email</span></div>' +
+        '<div class="lrow"><span>Legacy contribution</span><span>Contact the team</span></div>' +
+        '<div class="lrow"><span>Give in memory</span><span>Contact the team</span></div>' +
+        '<div class="lrow"><span>Employer matching</span><span>Ask the team</span></div></div>' +
+        '<p class="small muted" style="margin-top:20px">Contact the team for payment instructions and contribution documentation.</p>' +
       '</div></div></section></main>';
   }
 
@@ -860,11 +866,11 @@
     var ref = "MRD-" + String(Math.floor(Math.random() * 900000) + 100000);
     var dest = D.to === "general" ? "where it is needed most" : (D.to.indexOf("prog") === 0 ? PROGRAMS[+D.to.slice(4)].t.toLowerCase() : ARTISTS[D.to].name);
     var cadence = D.monthly ? ' monthly' : ' one-time';
-    var subject = encodeURIComponent('Pre-launch giving waitlist ' + ref);
-    var body = encodeURIComponent('Hello Meridian Trust team,\n\nI would like to register interest in a ' + money(D.amount) + cadence + ' contribution after the December 20, 2026 launch.\nReference: ' + ref + '\nI would like it to support: ' + dest + '\n' + (D.taxInfoInquiry ? '\nI would also like information about contribution and tax documentation.\n' : '') + '\nI understand this is a waitlist request and no payment has been made. Please reply with the next steps after launch.\n\nMy name and contact details:\n');
+    var subject = encodeURIComponent('Meridian Trust donation ' + ref);
+    var body = encodeURIComponent('Hello Meridian Trust team,\n\nI would like to arrange a ' + money(D.amount) + cadence + ' contribution.\nReference: ' + ref + '\nI would like it to support: ' + dest + '\n' + (D.taxInfoInquiry ? '\nI would also like information about contribution and tax documentation.\n' : '') + '\nPlease reply with payment instructions.\n\nMy name and contact details:\n');
     var mailto = 'mailto:meridiantrust3@gmail.com?subject=' + subject + '&body=' + body;
-    wb.innerHTML = '<div class="done"><h3>Pre-launch request</h3>' +
-      '<p>This registers interest in a ' + money(D.amount) + cadence + ' contribution for ' + dest + ' after the December 20, 2026 launch. No payment has been made. Email our team with the reference below and they will reply with next steps.</p>' +
+    wb.innerHTML = '<div class="done"><h3>Arrange your donation</h3>' +
+      '<p>Your email will ask the team to arrange a ' + money(D.amount) + cadence + ' contribution for ' + dest + '. The website does not process payment; the team will reply with instructions.</p>' +
       (D.taxInfoInquiry ? '<p class="small">Your email will also ask for information about contribution and tax documentation.</p>' : '') +
       '<p class="ref">' + ref + '</p>' +
       '<p><a class="btn" href="' + mailto + '">Email the team</a></p>' +

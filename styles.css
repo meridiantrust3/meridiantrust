@@ -217,6 +217,7 @@
   .firm-cta .btn{ flex:none; }
 
   .host-card{ display:grid; grid-template-columns:minmax(220px,.72fr) 1.28fr; background:var(--deep); color:#fff; border:1px solid var(--deep); overflow:hidden; }
+  .host-card + .host-card{ margin-top:18px; }
   .host-card__portrait{ aspect-ratio:3/4; overflow:hidden; background:#211b16; }
   .host-card__portrait img{ display:block; width:100%; height:100%; object-fit:cover; }
   .host-card__body{ display:flex; flex-direction:column; justify-content:center; padding:clamp(26px,5vw,54px); }
